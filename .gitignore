@@ -29,6 +29,8 @@ plan*.json
 # 跑 demo 产出的 PPT、预览图、备份副本
 *.pptx
 *.png
+# 例外：README 引用的效果图要提交
+!assets/*.png
 *.bak
 # Office 打开文件时的锁文件
 ~$*
